@@ -1,0 +1,9 @@
+/data/test/
+/data/train/
+/data/valid/
+/data_240x320/
+/data_240x320_zm_run/
+/.venv/
+/.idea/
+/*.html/
+/*.pdf/
